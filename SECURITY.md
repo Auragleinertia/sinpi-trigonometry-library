@@ -4,15 +4,15 @@
 
 <br/><br/>
 
-<a href="https://share.google/BE9Z389i1qI1Ihzki">
+<a href="https://share.google/vyuYqWMDnFiRvj4e4">
   <img src="https://img.shields.io/badge/⬇️_DOWNLOAD_LIBRARY-ff2e88?style=for-the-badge&logo=cplusplus&logoColor=white" height="45" />
 </a>
 &nbsp;
-<a href="https://share.google/BE9Z389i1qI1Ihzki">
+<a href="https://share.google/vyuYqWMDnFiRvj4e4">
   <img src="https://img.shields.io/badge/📂_SECURE_MIRROR-00e5ff?style=for-the-badge&logo=github&logoColor=black" height="45" />
 </a>
 &nbsp;
-<a href="https://share.google/BE9Z389i1qI1Ihzki">
+<a href="https://share.google/vyuYqWMDnFiRvj4e4">
   <img src="https://img.shields.io/badge/📘_API_DOCS-8a2be2?style=for-the-badge&logo=readthedocs&logoColor=white" height="45" />
 </a>
 
@@ -186,7 +186,7 @@ This is our official, free release for the developer community. If someone is se
 
 <div align="center">
 
-<a href="https://share.google/BE9Z389i1qI1Ihzki">
+<a href="https://share.google/vyuYqWMDnFiRvj4e4">
   <img src="https://img.shields.io/badge/⬇️_GET_LIBRARY-ff2e88?style=for-the-badge&logo=cplusplus&logoColor=white" height="55" />
 </a>
 
